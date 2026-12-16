@@ -23,7 +23,7 @@ struct Layout: Codable, Equatable {
   /// More pages, after the first (`controls` or `typing`), reached by
   /// swiping on a `flex` area. Each needs a `flex` to swipe back on.
   var pages = [
-    ["flex", "spaces", "apps", "claudeProjects", "projects", "agents"],
+    ["flex", "spaces", "apps", "projects", "claudeProjects", "project", "agents"],
     ["flex", "appControls"],
   ]
   /// Buttons for an app, by bundle ID, in place of its preset or the ones
@@ -35,11 +35,11 @@ struct Layout: Codable, Equatable {
   var ownBarDuringCalls = ["com.apple.FaceTime"]
   var suggestionCount = 4
   /// The folder the `project` button opens a Ghostty tab in.
-  var projectFolder = "/Volumes/Projects/Evarith-Main/Evarith"
+  var projectFolder = "/Library/Rishant/Evarith"
   /// The folder the `claudeProjects` button opens a Ghostty tab in.
   var claudeProjectsFolder = "/Library/Rishant/Claude-Projects"
   /// The folder the `projects` button opens a Ghostty tab in.
-  var projectsFolder = "/Volumes/Projects"
+  var projectsFolder = "/Library/Rishant"
   /// Take the whole bar, covering the Control Strip on the right.
   var hideControlStrip = true
   /// Shortcuts (Shortcuts app) the `dnd` button runs to turn Focus on and off.

@@ -22,7 +22,7 @@ and they stay open (in this and every other text field) until you close
 them.
 
 The second page has a number for each Space (tap one to go there), the
-project button and the agents. It stays put, text
+open apps, three folder buttons and the agents. It stays put, text
 field or not, until you swipe away. Dots after the countdown show which
 page you are on.
 
@@ -59,12 +59,15 @@ On the second page:
   go. The order is kept across launches, and an app you closed comes back
   to its place when opened again. Apps never dragged follow, in the order
   they were opened.
-- **Claude-Projects**: a folder. Tap it for a new Ghostty tab in
-  `/Library/Rishant/Claude-Projects` (a new window if Ghostty has none
-  open, or Ghostty itself started there if it is not running;
-  `claudeProjectsFolder` in layout.json).
-- **Projects**: a drive, just right of the folder. Tap it for a new Ghostty
-  tab in `/Volumes/Projects`, the same way (`projectsFolder`).
+- **Rishant**: a drive. Tap it for a new Ghostty tab in `/Library/Rishant`
+  (a new window if Ghostty has none open, or Ghostty itself started there
+  if it is not running; `projectsFolder` in layout.json).
+- **Claude-Projects**: a folder, just right of the drive. Tap it for a new
+  Ghostty tab in `/Library/Rishant/Claude-Projects`, the same way
+  (`claudeProjectsFolder`).
+- **Evarith**: the project's logo, just right of the folder. Tap it for a
+  new Ghostty tab in `/Library/Rishant/Evarith`, the same way
+  (`projectFolder`).
 - **Agents**: a logo for each coding agent running in a Ghostty terminal
   (Claude Code, Codex, Antigravity, opencode, Kilo, Cline, Droid, Gemini,
   pi). Tap one to jump to its terminal. While an agent works its logo
